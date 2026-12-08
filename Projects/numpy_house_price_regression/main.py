@@ -1,13 +1,7 @@
-"""
-NumPy House Price Regression scaffold.
-
-Run this with: python scaffold.py
-Uses functions defined in model.py.
-"""
-
 import numpy as np
 
-from model import house_price_pipeline
+from pipeline import house_price_pipeline
+
 
 def main():
     np.random.seed(0)
